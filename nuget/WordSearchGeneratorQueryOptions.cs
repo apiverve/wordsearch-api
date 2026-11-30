@@ -11,7 +11,7 @@ namespace APIVerve.API.WordSearchGenerator
     public class WordSearchGeneratorQueryOptions
     {
         /// <summary>
-        /// Array of words to hide in the puzzle (3-20 words)
+        /// Array of words to hide in the puzzle (3-20 words), in Latin, Cyrillic or Greek letters; the grid is filled from the same alphabet
         /// </summary>
         [JsonProperty("words")]
         public List<string> Words { get; set; }
