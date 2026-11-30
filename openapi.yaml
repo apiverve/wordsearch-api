@@ -347,7 +347,10 @@ paths:
               properties:
                 words:
                   type: string
-                  description: Array of words to hide in the puzzle (3-20 words)
+                  description: >-
+                    Array of words to hide in the puzzle (3-20 words), in Latin,
+                    Cyrillic or Greek letters; the grid is filled from the same
+                    alphabet
                 size:
                   type: integer
                   description: Grid size
