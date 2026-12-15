@@ -1,6 +1,6 @@
 name: apiverve_wordsearch
 description: "Word Search Generator is a word search API that creates customizable word search puzzles with configurable grid size, word placement, and difficulty levels."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/wordsearch?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/wordsearch-api/tree/main/dart
 
